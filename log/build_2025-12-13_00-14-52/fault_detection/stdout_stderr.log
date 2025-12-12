@@ -1,0 +1,19 @@
+[35m[1mConsolidate compiler generated dependencies of target challenge2[0m
+[100%] Built target challenge2
+-- Install configuration: ""
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/package_run_dependencies/fault_detection
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/parent_prefix_path/fault_detection
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.sh
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.sh
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.dsv
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.bash
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.sh
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.zsh
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.dsv
+-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.dsv
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/packages/fault_detection
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig.cmake
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig-version.cmake
+-- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.xml

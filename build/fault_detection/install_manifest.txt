@@ -1,0 +1,16 @@
+/home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2
+/home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/package_run_dependencies/fault_detection
+/home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/parent_prefix_path/fault_detection
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.sh
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.dsv
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.sh
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.dsv
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.bash
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.sh
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.zsh
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.dsv
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.dsv
+/home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/packages/fault_detection
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig.cmake
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig-version.cmake
+/home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.xml

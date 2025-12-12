@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-ebf9057fc8a70feaf855.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "sysmonitor_interfaces__py",
+					"jsonFile" : "directory-sysmonitor_interfaces__py-e385055c98ad7146fe76.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/silvia/es2_ws/build/sysmonitor_interfaces/sysmonitor_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "sysmonitor_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_sysmonitor_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_sysmonitor_interfaces_egg-ef0b9c433c5fb6911423.json",
+					"name" : "ament_cmake_python_build_sysmonitor_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_sysmonitor_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_sysmonitor_interfaces-9f62d06c853479067313.json",
+					"name" : "ament_cmake_python_copy_sysmonitor_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces-2683aa9cfb67d4415e05.json",
+					"name" : "sysmonitor_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__cpp-360dd893939fde8220ae.json",
+					"name" : "sysmonitor_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "sysmonitor_interfaces__py::@aec8500a670ef2cc6564",
+					"jsonFile" : "target-sysmonitor_interfaces__py-2d076e83feb3f425d372.json",
+					"name" : "sysmonitor_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_generator_c-ef4a940a46b6486cd9fa.json",
+					"name" : "sysmonitor_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_generator_py-44f4156880d4ec28cc6d.json",
+					"name" : "sysmonitor_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_c-b3f5e3bea77fc1a36f5e.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_c__pyext-475528a3ccf2a49048a9.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_cpp-737e90525a374164052e.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_fastrtps_c-b2c4769452a5ad82b336.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_fastrtps_c__pyext-0f46b982a5b265997fe4.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp-3328ebf95c3ed68dc72c.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_introspection_c-583cbaac2655bd982818.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_introspection_c__pyext-110d0176481bbec16e2b.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces__rosidl_typesupport_introspection_cpp-9ab6903788b2432a3ca7.json",
+					"name" : "sysmonitor_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sysmonitor_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sysmonitor_interfaces_uninstall-a9d172d70c0264672bdc.json",
+					"name" : "sysmonitor_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-eed7efb882ef2c3b91af.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/silvia/es2_ws/build/sysmonitor_interfaces",
+		"source" : "/home/silvia/es2_ws/src/sysmonitor_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

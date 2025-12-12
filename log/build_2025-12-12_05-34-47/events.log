@@ -1,0 +1,575 @@
+[0.000000] (-) TimerEvent: {}
+[0.000189] (sysmonitor_interfaces) JobQueued: {'identifier': 'sysmonitor_interfaces', 'dependencies': OrderedDict()}
+[0.000311] (fault_detection) JobQueued: {'identifier': 'fault_detection', 'dependencies': OrderedDict([('sysmonitor_interfaces', '/home/silvia/es2_ws/install/sysmonitor_interfaces')])}
+[0.000364] (sysmonitor_interfaces) JobStarted: {'identifier': 'sysmonitor_interfaces'}
+[0.010049] (sysmonitor_interfaces) JobProgress: {'identifier': 'sysmonitor_interfaces', 'progress': 'cmake'}
+[0.011155] (sysmonitor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/silvia/es2_ws/src/sysmonitor_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/silvia/es2_ws/install/sysmonitor_interfaces'], 'cwd': '/home/silvia/es2_ws/build/sysmonitor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/sysmonitor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098883] (-) TimerEvent: {}
+[0.122902] (sysmonitor_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.201587] (-) TimerEvent: {}
+[0.219529] (sysmonitor_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.227362] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.305055] (-) TimerEvent: {}
+[0.330433] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.347477] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.347694] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.347788] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.354554] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.405285] (-) TimerEvent: {}
+[0.467667] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.481288] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.481839] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.482560] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.488453] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.506935] (-) TimerEvent: {}
+[0.611085] (-) TimerEvent: {}
+[0.711836] (-) TimerEvent: {}
+[0.787607] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.812575] (-) TimerEvent: {}
+[0.913550] (-) TimerEvent: {}
+[0.945473] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.950989] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.961403] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.013774] (-) TimerEvent: {}
+[1.040355] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.114600] (-) TimerEvent: {}
+[1.215938] (-) TimerEvent: {}
+[1.317675] (-) TimerEvent: {}
+[1.418820] (-) TimerEvent: {}
+[1.520113] (-) TimerEvent: {}
+[1.570539] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.623894] (-) TimerEvent: {}
+[1.724652] (-) TimerEvent: {}
+[1.826937] (-) TimerEvent: {}
+[1.927594] (-) TimerEvent: {}
+[1.940332] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.028932] (-) TimerEvent: {}
+[2.130448] (-) TimerEvent: {}
+[2.232580] (-) TimerEvent: {}
+[2.333629] (-) TimerEvent: {}
+[2.365149] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.429769] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.432967] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.433685] (-) TimerEvent: {}
+[2.513542] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.516420] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.516616] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.516728] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.534462] (-) TimerEvent: {}
+[2.556689] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.611505] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.636453] (-) TimerEvent: {}
+[2.638589] (sysmonitor_interfaces) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.640444] (sysmonitor_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.641493] (sysmonitor_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.644853] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.685496] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[2.699456] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/silvia/es2_ws/build/sysmonitor_interfaces\n'}
+[2.711674] (sysmonitor_interfaces) CommandEnded: {'returncode': 0}
+[2.712251] (sysmonitor_interfaces) JobProgress: {'identifier': 'sysmonitor_interfaces', 'progress': 'build'}
+[2.715797] (sysmonitor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/silvia/es2_ws/build/sysmonitor_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/silvia/es2_ws/build/sysmonitor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/sysmonitor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.737085] (-) TimerEvent: {}
+[2.830787] (sysmonitor_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.838627] (-) TimerEvent: {}
+[2.872954] (sysmonitor_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.939460] (-) TimerEvent: {}
+[3.041003] (-) TimerEvent: {}
+[3.143458] (-) TimerEvent: {}
+[3.243927] (-) TimerEvent: {}
+[3.344540] (-) TimerEvent: {}
+[3.351676] (sysmonitor_interfaces) StdoutLine: {'line': b'[  6%] Built target sysmonitor_interfaces__cpp\n'}
+[3.395714] (sysmonitor_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_sysmonitor_interfaces\n'}
+[3.407939] (sysmonitor_interfaces) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.446492] (-) TimerEvent: {}
+[3.549269] (-) TimerEvent: {}
+[3.650017] (-) TimerEvent: {}
+[3.662464] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_generator_c.dir/rosidl_generator_c/sysmonitor_interfaces/msg/detail/sysmon__functions.c.o\x1b[0m\n'}
+[3.750189] (-) TimerEvent: {}
+[3.754992] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libsysmonitor_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[3.827727] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 16%] Built target sysmonitor_interfaces__rosidl_generator_c\n'}
+[3.844094] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.850420] (-) TimerEvent: {}
+[3.951399] (-) TimerEvent: {}
+[3.957928] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sysmonitor_interfaces/msg/sysmon__type_support.cpp.o\x1b[0m\n'}
+[4.053447] (-) TimerEvent: {}
+[4.154461] (-) TimerEvent: {}
+[4.257357] (-) TimerEvent: {}
+[4.359649] (-) TimerEvent: {}
+[4.461595] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sysmonitor_interfaces/msg/detail/dds_fastrtps/sysmon__type_support.cpp.o\x1b[0m\n'}
+[4.461829] (-) TimerEvent: {}
+[4.553097] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX shared library libsysmonitor_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.561990] (-) TimerEvent: {}
+[4.636262] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 29%] Built target sysmonitor_interfaces__rosidl_typesupport_cpp\n'}
+[4.653837] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.664619] (-) TimerEvent: {}
+[4.766448] (-) TimerEvent: {}
+[4.867218] (-) TimerEvent: {}
+[4.968544] (-) TimerEvent: {}
+[5.068851] (-) TimerEvent: {}
+[5.169237] (-) TimerEvent: {}
+[5.189581] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sysmonitor_interfaces/msg/detail/sysmon__type_support.cpp.o\x1b[0m\n'}
+[5.270946] (-) TimerEvent: {}
+[5.340550] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking CXX shared library libsysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.371136] (-) TimerEvent: {}
+[5.473719] (-) TimerEvent: {}
+[5.564655] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 38%] Built target sysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[5.575240] (-) TimerEvent: {}
+[5.675751] (-) TimerEvent: {}
+[5.776514] (-) TimerEvent: {}
+[5.878229] (-) TimerEvent: {}
+[5.986503] (-) TimerEvent: {}
+[6.007545] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking CXX shared library libsysmonitor_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.086792] (-) TimerEvent: {}
+[6.103563] (sysmonitor_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[6.105560] (sysmonitor_interfaces) StdoutLine: {'line': b'creating sysmonitor_interfaces.egg-info\n'}
+[6.105750] (sysmonitor_interfaces) StdoutLine: {'line': b'writing sysmonitor_interfaces.egg-info/PKG-INFO\n'}
+[6.105870] (sysmonitor_interfaces) StdoutLine: {'line': b'writing dependency_links to sysmonitor_interfaces.egg-info/dependency_links.txt\n'}
+[6.106649] (sysmonitor_interfaces) StdoutLine: {'line': b'writing top-level names to sysmonitor_interfaces.egg-info/top_level.txt\n'}
+[6.106771] (sysmonitor_interfaces) StdoutLine: {'line': b"writing manifest file 'sysmonitor_interfaces.egg-info/SOURCES.txt'\n"}
+[6.109728] (sysmonitor_interfaces) StdoutLine: {'line': b"reading manifest file 'sysmonitor_interfaces.egg-info/SOURCES.txt'\n"}
+[6.110877] (sysmonitor_interfaces) StdoutLine: {'line': b"writing manifest file 'sysmonitor_interfaces.egg-info/SOURCES.txt'\n"}
+[6.113438] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 41%] Built target sysmonitor_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[6.152506] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.187511] (-) TimerEvent: {}
+[6.197685] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 45%] Built target ament_cmake_python_build_sysmonitor_interfaces_egg\n'}
+[6.214778] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.287671] (-) TimerEvent: {}
+[6.388260] (-) TimerEvent: {}
+[6.490223] (-) TimerEvent: {}
+[6.590819] (-) TimerEvent: {}
+[6.669615] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sysmonitor_interfaces/msg/detail/sysmon__type_support_c.cpp.o\x1b[0m\n'}
+[6.691293] (-) TimerEvent: {}
+[6.783818] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sysmonitor_interfaces/msg/detail/sysmon__type_support.c.o\x1b[0m\n'}
+[6.791880] (-) TimerEvent: {}
+[6.841757] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library libsysmonitor_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.890708] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 58%] Built target sysmonitor_interfaces__rosidl_typesupport_introspection_c\n'}
+[6.892464] (-) TimerEvent: {}
+[6.905470] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.999213] (-) TimerEvent: {}
+[7.100428] (-) TimerEvent: {}
+[7.201555] (-) TimerEvent: {}
+[7.302008] (-) TimerEvent: {}
+[7.397076] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/sysmonitor_interfaces/msg/sysmon__type_support.cpp.o\x1b[0m\n'}
+[7.403478] (-) TimerEvent: {}
+[7.451066] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libsysmonitor_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.480781] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libsysmonitor_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.503587] (-) TimerEvent: {}
+[7.531479] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 70%] Built target sysmonitor_interfaces__rosidl_typesupport_c\n'}
+[7.607443] (-) TimerEvent: {}
+[7.677901] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 70%] Built target sysmonitor_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[7.709068] (-) TimerEvent: {}
+[7.719500] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 70%] Built target sysmonitor_interfaces\n'}
+[7.766654] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.811720] (-) TimerEvent: {}
+[7.913395] (-) TimerEvent: {}
+[8.014196] (-) TimerEvent: {}
+[8.116866] (-) TimerEvent: {}
+[8.219404] (-) TimerEvent: {}
+[8.320446] (-) TimerEvent: {}
+[8.345337] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 74%] Built target sysmonitor_interfaces__py\n'}
+[8.379820] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_generator_py.dir/rosidl_generator_py/sysmonitor_interfaces/msg/_sysmon_s.c.o\x1b[0m\n'}
+[8.424265] (-) TimerEvent: {}
+[8.525234] (-) TimerEvent: {}
+[8.545937] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sysmonitor_interfaces/libsysmonitor_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[8.606549] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 80%] Built target sysmonitor_interfaces__rosidl_generator_py\n'}
+[8.626523] (-) TimerEvent: {}
+[8.641783] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[8.643480] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[8.728087] (-) TimerEvent: {}
+[8.830524] (-) TimerEvent: {}
+[8.859598] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[8.859975] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[8.931874] (-) TimerEvent: {}
+[8.939953] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 93%] Built target sysmonitor_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[8.947688] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 93%] Built target sysmonitor_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[8.982728] (sysmonitor_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/sysmonitor_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.034643] (-) TimerEvent: {}
+[9.135510] (-) TimerEvent: {}
+[9.157743] (sysmonitor_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.222107] (sysmonitor_interfaces) StdoutLine: {'line': b'[100%] Built target sysmonitor_interfaces__rosidl_typesupport_c__pyext\n'}
+[9.236469] (-) TimerEvent: {}
+[9.240249] (sysmonitor_interfaces) CommandEnded: {'returncode': 0}
+[9.240919] (sysmonitor_interfaces) JobProgress: {'identifier': 'sysmonitor_interfaces', 'progress': 'install'}
+[9.255576] (sysmonitor_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/silvia/es2_ws/build/sysmonitor_interfaces'], 'cwd': '/home/silvia/es2_ws/build/sysmonitor_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/sysmonitor_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.270295] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.270658] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/ament_index/resource_index/rosidl_interfaces/sysmonitor_interfaces\n'}
+[9.270786] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.270891] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.271014] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/sysmon.h\n'}
+[9.273488] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.273654] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__functions.c\n'}
+[9.273763] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__functions.h\n'}
+[9.273864] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__struct.h\n'}
+[9.273961] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__type_support.h\n'}
+[9.276487] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[9.276639] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/library_path.sh\n'}
+[9.276744] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/library_path.dsv\n'}
+[9.276843] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_generator_c.so\n'}
+[9.280411] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_generator_c.so" to ""\n'}
+[9.280626] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.280737] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.280837] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[9.280935] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.281041] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__rosidl_typesupport_fastrtps_c.h\n'}
+[9.281140] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[9.281235] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.281427] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.281554] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.281653] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[9.283519] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.283803] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__type_support.c\n'}
+[9.283917] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__rosidl_typesupport_introspection_c.h\n'}
+[9.284018] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[9.284214] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[9.284328] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_c.so\n'}
+[9.288496] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[9.288814] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.288930] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.289052] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/sysmon.hpp\n'}
+[9.289152] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.289250] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__struct.hpp\n'}
+[9.289458] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__type_support.hpp\n'}
+[9.289634] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__traits.hpp\n'}
+[9.289746] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__builder.hpp\n'}
+[9.289842] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[9.289939] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.290035] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.290131] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[9.290226] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.290323] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/dds_fastrtps\n'}
+[9.292629] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.292729] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[9.292812] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[9.292893] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces\n'}
+[9.292972] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg\n'}
+[9.293057] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail\n'}
+[9.293135] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__type_support.cpp\n'}
+[9.293212] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/include/sysmonitor_interfaces/sysmonitor_interfaces/msg/detail/sysmon__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.293347] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[9.293474] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[9.293554] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_cpp.so\n'}
+[9.297514] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[9.297663] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/pythonpath.sh\n'}
+[9.297750] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/pythonpath.dsv\n'}
+[9.297833] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces-0.0.0-py3.10.egg-info\n'}
+[9.297915] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[9.297997] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[9.298091] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[9.298173] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[9.298253] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces\n'}
+[9.298333] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[9.300494] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.300666] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg\n'}
+[9.300786] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg/_sysmon.py\n'}
+[9.300870] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg/__init__.py\n'}
+[9.300940] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg/_sysmon_s.c\n'}
+[9.301008] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[9.301083] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/__init__.py\n'}
+[9.301151] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/_sysmonitor_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[9.301219] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.301384] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/libsysmonitor_interfaces__rosidl_generator_py.so\n'}
+[9.301481] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.339625] (-) TimerEvent: {}
+[9.357627] (sysmonitor_interfaces) StdoutLine: {'line': b"Listing '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces'...\n"}
+[9.357817] (sysmonitor_interfaces) StdoutLine: {'line': b"Compiling '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/__init__.py'...\n"}
+[9.357908] (sysmonitor_interfaces) StdoutLine: {'line': b"Listing '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg'...\n"}
+[9.357987] (sysmonitor_interfaces) StdoutLine: {'line': b"Compiling '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg/__init__.py'...\n"}
+[9.358063] (sysmonitor_interfaces) StdoutLine: {'line': b"Compiling '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/msg/_sysmon.py'...\n"}
+[9.365724] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.365959] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.366063] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.366158] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.366247] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.366495] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages/sysmonitor_interfaces/sysmonitor_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.367956] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_generator_py.so\n'}
+[9.368342] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/sysmonitor_interfaces/lib/libsysmonitor_interfaces__rosidl_generator_py.so" to ""\n'}
+[9.368496] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/msg/Sysmon.idl\n'}
+[9.368731] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/msg/Sysmon.msg\n'}
+[9.368952] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/ament_index/resource_index/package_run_dependencies/sysmonitor_interfaces\n'}
+[9.370294] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/ament_index/resource_index/parent_prefix_path/sysmonitor_interfaces\n'}
+[9.370490] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/ament_prefix_path.sh\n'}
+[9.370584] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/ament_prefix_path.dsv\n'}
+[9.370672] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/path.sh\n'}
+[9.370749] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/environment/path.dsv\n'}
+[9.370823] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/local_setup.bash\n'}
+[9.370897] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/local_setup.sh\n'}
+[9.372585] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/local_setup.zsh\n'}
+[9.372798] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/local_setup.dsv\n'}
+[9.372936] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/package.dsv\n'}
+[9.373060] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/ament_index/resource_index/packages/sysmonitor_interfaces\n'}
+[9.373427] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_generator_cExport.cmake\n'}
+[9.374495] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.374637] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.374732] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.374818] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.374893] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.374967] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[9.375040] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.375113] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_generator_cppExport.cmake\n'}
+[9.375185] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.375257] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.375340] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.376596] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.376774] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[9.376898] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.376989] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_generator_pyExport.cmake\n'}
+[9.377064] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/export_sysmonitor_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.377139] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[9.379492] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.380525] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.380643] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.380722] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.380804] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.380878] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.380951] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfacesConfig.cmake\n'}
+[9.381023] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake/sysmonitor_interfacesConfig-version.cmake\n'}
+[9.381094] (sysmonitor_interfaces) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/package.xml\n'}
+[9.387578] (sysmonitor_interfaces) CommandEnded: {'returncode': 0}
+[9.429350] (sysmonitor_interfaces) JobEnded: {'identifier': 'sysmonitor_interfaces', 'rc': 0}
+[9.436781] (fault_detection) JobStarted: {'identifier': 'fault_detection'}
+[9.440153] (-) TimerEvent: {}
+[9.445495] (fault_detection) JobProgress: {'identifier': 'fault_detection', 'progress': 'cmake'}
+[9.445591] (fault_detection) Command: {'cmd': ['/usr/bin/cmake', '/home/silvia/es2_ws/src/fault_detection', '-DCMAKE_INSTALL_PREFIX=/home/silvia/es2_ws/install/fault_detection'], 'cwd': '/home/silvia/es2_ws/build/fault_detection', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/fault_detection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble')]), 'shell': False}
+[9.533158] (fault_detection) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[9.541441] (-) TimerEvent: {}
+[9.643161] (fault_detection) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[9.643491] (-) TimerEvent: {}
+[9.658622] (fault_detection) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[9.743693] (-) TimerEvent: {}
+[9.784968] (fault_detection) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[9.805358] (fault_detection) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[9.805819] (fault_detection) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[9.806759] (fault_detection) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[9.811361] (fault_detection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[9.843983] (-) TimerEvent: {}
+[9.945307] (-) TimerEvent: {}
+[9.974745] (fault_detection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[9.991996] (fault_detection) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[9.992659] (fault_detection) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[9.995439] (fault_detection) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[10.000495] (fault_detection) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[10.045434] (-) TimerEvent: {}
+[10.145975] (-) TimerEvent: {}
+[10.247990] (-) TimerEvent: {}
+[10.257143] (fault_detection) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[10.350438] (-) TimerEvent: {}
+[10.418622] (fault_detection) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[10.451020] (-) TimerEvent: {}
+[10.474639] (fault_detection) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[10.484847] (fault_detection) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[10.495482] (fault_detection) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[10.518806] (fault_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[10.553649] (-) TimerEvent: {}
+[10.555541] (fault_detection) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[10.639180] (fault_detection) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[10.639430] (fault_detection) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[10.653707] (-) TimerEvent: {}
+[10.754382] (-) TimerEvent: {}
+[10.764029] (fault_detection) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[10.817511] (fault_detection) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[10.854577] (-) TimerEvent: {}
+[10.882634] (fault_detection) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.897935] (fault_detection) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[10.956541] (-) TimerEvent: {}
+[11.036505] (fault_detection) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[11.036882] (fault_detection) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[11.057090] (-) TimerEvent: {}
+[11.159746] (-) TimerEvent: {}
+[11.174027] (fault_detection) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[11.177048] (fault_detection) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[11.261051] (-) TimerEvent: {}
+[11.279619] (fault_detection) StdoutLine: {'line': b'-- Found sysmonitor_interfaces: 0.0.0 (/home/silvia/es2_ws/install/sysmonitor_interfaces/share/sysmonitor_interfaces/cmake)\n'}
+[11.309775] (fault_detection) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[11.362075] (-) TimerEvent: {}
+[11.463098] (-) TimerEvent: {}
+[11.482810] (fault_detection) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[11.484609] (fault_detection) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/silvia/es2_ws/src/fault_detection/include\n'}
+[11.484841] (fault_detection) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[11.488478] (fault_detection) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[11.489031] (fault_detection) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[11.489536] (fault_detection) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[11.492573] (fault_detection) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[11.510582] (fault_detection) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.513790] (fault_detection) StdoutLine: {'line': b'-- Generating done\n'}
+[11.521453] (fault_detection) StdoutLine: {'line': b'-- Build files have been written to: /home/silvia/es2_ws/build/fault_detection\n'}
+[11.535626] (fault_detection) CommandEnded: {'returncode': 0}
+[11.536544] (fault_detection) JobProgress: {'identifier': 'fault_detection', 'progress': 'build'}
+[11.536919] (fault_detection) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/silvia/es2_ws/build/fault_detection', '--', '-j2', '-l2'], 'cwd': '/home/silvia/es2_ws/build/fault_detection', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/fault_detection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble')]), 'shell': False}
+[11.564058] (-) TimerEvent: {}
+[11.666919] (-) TimerEvent: {}
+[11.672026] (fault_detection) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/challenge2.dir/src/main.cpp.o\x1b[0m\n'}
+[11.769985] (-) TimerEvent: {}
+[11.872162] (-) TimerEvent: {}
+[11.974324] (-) TimerEvent: {}
+[12.076593] (-) TimerEvent: {}
+[12.179068] (-) TimerEvent: {}
+[12.279577] (-) TimerEvent: {}
+[12.382128] (-) TimerEvent: {}
+[12.483419] (-) TimerEvent: {}
+[12.587747] (-) TimerEvent: {}
+[12.691033] (-) TimerEvent: {}
+[12.792400] (-) TimerEvent: {}
+[12.894520] (-) TimerEvent: {}
+[12.996970] (-) TimerEvent: {}
+[13.103180] (-) TimerEvent: {}
+[13.209379] (-) TimerEvent: {}
+[13.315626] (-) TimerEvent: {}
+[13.421916] (-) TimerEvent: {}
+[13.526187] (-) TimerEvent: {}
+[13.626680] (-) TimerEvent: {}
+[13.729242] (-) TimerEvent: {}
+[13.834396] (-) TimerEvent: {}
+[13.940025] (-) TimerEvent: {}
+[14.045654] (-) TimerEvent: {}
+[14.150544] (-) TimerEvent: {}
+[14.252499] (-) TimerEvent: {}
+[14.358407] (-) TimerEvent: {}
+[14.458863] (-) TimerEvent: {}
+[14.563182] (-) TimerEvent: {}
+[14.664245] (-) TimerEvent: {}
+[14.766130] (-) TimerEvent: {}
+[14.869015] (-) TimerEvent: {}
+[14.971852] (-) TimerEvent: {}
+[15.076129] (-) TimerEvent: {}
+[15.182085] (-) TimerEvent: {}
+[15.284454] (-) TimerEvent: {}
+[15.385138] (-) TimerEvent: {}
+[15.485519] (-) TimerEvent: {}
+[15.587200] (-) TimerEvent: {}
+[15.691174] (-) TimerEvent: {}
+[15.794453] (-) TimerEvent: {}
+[15.902054] (-) TimerEvent: {}
+[16.003991] (-) TimerEvent: {}
+[16.110398] (-) TimerEvent: {}
+[16.217577] (-) TimerEvent: {}
+[16.323651] (-) TimerEvent: {}
+[16.425874] (-) TimerEvent: {}
+[16.528437] (-) TimerEvent: {}
+[16.630029] (-) TimerEvent: {}
+[16.732764] (-) TimerEvent: {}
+[16.838398] (-) TimerEvent: {}
+[16.942889] (-) TimerEvent: {}
+[17.050412] (-) TimerEvent: {}
+[17.154434] (-) TimerEvent: {}
+[17.255306] (-) TimerEvent: {}
+[17.362182] (-) TimerEvent: {}
+[17.467680] (-) TimerEvent: {}
+[17.572492] (-) TimerEvent: {}
+[17.675553] (-) TimerEvent: {}
+[17.781125] (-) TimerEvent: {}
+[17.883527] (-) TimerEvent: {}
+[17.987442] (-) TimerEvent: {}
+[18.093871] (-) TimerEvent: {}
+[18.196909] (-) TimerEvent: {}
+[18.300102] (-) TimerEvent: {}
+[18.405387] (-) TimerEvent: {}
+[18.511438] (-) TimerEvent: {}
+[18.613076] (-) TimerEvent: {}
+[18.719495] (-) TimerEvent: {}
+[18.822484] (-) TimerEvent: {}
+[18.927777] (-) TimerEvent: {}
+[19.029481] (-) TimerEvent: {}
+[19.129949] (-) TimerEvent: {}
+[19.233240] (-) TimerEvent: {}
+[19.336638] (-) TimerEvent: {}
+[19.443430] (-) TimerEvent: {}
+[19.546626] (-) TimerEvent: {}
+[19.647578] (-) TimerEvent: {}
+[19.754044] (-) TimerEvent: {}
+[19.858245] (-) TimerEvent: {}
+[19.958940] (-) TimerEvent: {}
+[20.060673] (-) TimerEvent: {}
+[20.165566] (-) TimerEvent: {}
+[20.267055] (-) TimerEvent: {}
+[20.368257] (-) TimerEvent: {}
+[20.468857] (-) TimerEvent: {}
+[20.569598] (-) TimerEvent: {}
+[20.671498] (-) TimerEvent: {}
+[20.772258] (-) TimerEvent: {}
+[20.874456] (-) TimerEvent: {}
+[20.975439] (-) TimerEvent: {}
+[21.076462] (-) TimerEvent: {}
+[21.176902] (-) TimerEvent: {}
+[21.278766] (-) TimerEvent: {}
+[21.382007] (-) TimerEvent: {}
+[21.484511] (-) TimerEvent: {}
+[21.585618] (-) TimerEvent: {}
+[21.686773] (-) TimerEvent: {}
+[21.787788] (-) TimerEvent: {}
+[21.888923] (-) TimerEvent: {}
+[21.989950] (-) TimerEvent: {}
+[22.090598] (-) TimerEvent: {}
+[22.193307] (-) TimerEvent: {}
+[22.294354] (-) TimerEvent: {}
+[22.395126] (-) TimerEvent: {}
+[22.496197] (-) TimerEvent: {}
+[22.598554] (-) TimerEvent: {}
+[22.698900] (-) TimerEvent: {}
+[22.799272] (-) TimerEvent: {}
+[22.899622] (-) TimerEvent: {}
+[23.001959] (-) TimerEvent: {}
+[23.104168] (-) TimerEvent: {}
+[23.206449] (-) TimerEvent: {}
+[23.306931] (-) TimerEvent: {}
+[23.407219] (-) TimerEvent: {}
+[23.509581] (-) TimerEvent: {}
+[23.611920] (-) TimerEvent: {}
+[23.714573] (-) TimerEvent: {}
+[23.815078] (-) TimerEvent: {}
+[23.915446] (-) TimerEvent: {}
+[24.016240] (-) TimerEvent: {}
+[24.117376] (-) TimerEvent: {}
+[24.220327] (-) TimerEvent: {}
+[24.320770] (-) TimerEvent: {}
+[24.421206] (-) TimerEvent: {}
+[24.522166] (-) TimerEvent: {}
+[24.622785] (-) TimerEvent: {}
+[24.723511] (-) TimerEvent: {}
+[24.823967] (-) TimerEvent: {}
+[24.925702] (-) TimerEvent: {}
+[25.028141] (-) TimerEvent: {}
+[25.128774] (-) TimerEvent: {}
+[25.229899] (-) TimerEvent: {}
+[25.333814] (-) TimerEvent: {}
+[25.436346] (-) TimerEvent: {}
+[25.543470] (-) TimerEvent: {}
+[25.644490] (-) TimerEvent: {}
+[25.745591] (-) TimerEvent: {}
+[25.848369] (-) TimerEvent: {}
+[25.954835] (-) TimerEvent: {}
+[26.057016] (-) TimerEvent: {}
+[26.158620] (-) TimerEvent: {}
+[26.260610] (-) TimerEvent: {}
+[26.273043] (fault_detection) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable challenge2\x1b[0m\n'}
+[26.360969] (-) TimerEvent: {}
+[26.463410] (-) TimerEvent: {}
+[26.567563] (-) TimerEvent: {}
+[26.667962] (-) TimerEvent: {}
+[26.769994] (-) TimerEvent: {}
+[26.871468] (-) TimerEvent: {}
+[26.923870] (fault_detection) StdoutLine: {'line': b'[100%] Built target challenge2\n'}
+[26.957724] (fault_detection) CommandEnded: {'returncode': 0}
+[26.958862] (fault_detection) JobProgress: {'identifier': 'fault_detection', 'progress': 'install'}
+[26.961402] (fault_detection) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/silvia/es2_ws/build/fault_detection'], 'cwd': '/home/silvia/es2_ws/build/fault_detection', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'silvia'), ('LC_TIME', 'it_IT.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/silvia'), ('OLDPWD', '/home/silvia/es2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'it_IT.UTF-8'), ('MANAGERPID', '1540'), ('SYSTEMD_EXEC_PID', '1896'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4635'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'silvia'), ('JOURNAL_STREAM', '8:12210'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'silvia'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/silvia-VirtualBox:@/tmp/.ICE-unix/1655,unix/silvia-VirtualBox:/tmp/.ICE-unix/1655'), ('INVOCATION_ID', 'd43a78d80af747e89e7b64a1e4cc74a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'it_IT.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'it_IT.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCA6G3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'it_IT.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f7975904-f72c-48d1-a3e2-99387aefb39e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'it_IT.UTF-8'), ('LC_IDENTIFICATION', 'it_IT.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/silvia/es2_ws/build/fault_detection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'it_IT.UTF-8'), ('LC_PAPER', 'it_IT.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/silvia/es2_ws/install/sysmonitor_interfaces:/opt/ros/humble')]), 'shell': False}
+[26.971648] (-) TimerEvent: {}
+[26.974534] (fault_detection) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[26.974833] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2\n'}
+[26.980520] (fault_detection) StdoutLine: {'line': b'-- Set runtime path of "/home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2" to ""\n'}
+[26.980986] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/package_run_dependencies/fault_detection\n'}
+[26.981266] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/parent_prefix_path/fault_detection\n'}
+[26.981521] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.sh\n'}
+[26.981760] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.dsv\n'}
+[26.981976] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.sh\n'}
+[26.982202] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.dsv\n'}
+[26.982493] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.bash\n'}
+[26.982724] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.sh\n'}
+[26.982936] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.zsh\n'}
+[26.983141] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.dsv\n'}
+[26.984220] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.dsv\n'}
+[26.984521] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/packages/fault_detection\n'}
+[26.984764] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig.cmake\n'}
+[26.984973] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig-version.cmake\n'}
+[26.985181] (fault_detection) StdoutLine: {'line': b'-- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.xml\n'}
+[26.988550] (fault_detection) CommandEnded: {'returncode': 0}
+[27.011278] (fault_detection) JobEnded: {'identifier': 'fault_detection', 'rc': 0}
+[27.012490] (-) EventReactorShutdown: {}

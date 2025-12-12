@@ -1,0 +1,6 @@
+{
+  "package_name": "sysmonitor_interfaces",
+  "non_idl_tuples": [
+    "/home/silvia/es2_ws/src/sysmonitor_interfaces:msg/Sysmon.msg"
+  ]
+}

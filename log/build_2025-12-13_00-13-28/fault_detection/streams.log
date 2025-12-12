@@ -1,0 +1,26 @@
+[0.024s] Invoking command in '/home/silvia/es2_ws/build/fault_detection': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2
+[0.124s] [35m[1mConsolidate compiler generated dependencies of target challenge2[0m
+[0.166s] [ 50%] [32mBuilding CXX object CMakeFiles/challenge2.dir/src/main.cpp.o[0m
+[14.715s] [100%] [32m[1mLinking CXX executable challenge2[0m
+[15.288s] [100%] Built target challenge2
+[15.306s] Invoked command in '/home/silvia/es2_ws/build/fault_detection' returned '0': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2
+[15.310s] Invoking command in '/home/silvia/es2_ws/build/fault_detection': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --install /home/silvia/es2_ws/build/fault_detection
+[15.322s] -- Install configuration: ""
+[15.323s] -- Installing: /home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2
+[15.327s] -- Set runtime path of "/home/silvia/es2_ws/install/fault_detection/lib/fault_detection/challenge2" to ""
+[15.327s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/package_run_dependencies/fault_detection
+[15.328s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/parent_prefix_path/fault_detection
+[15.328s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.sh
+[15.328s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/ament_prefix_path.dsv
+[15.328s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.sh
+[15.329s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/environment/path.dsv
+[15.329s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.bash
+[15.329s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.sh
+[15.330s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.zsh
+[15.330s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/local_setup.dsv
+[15.330s] -- Installing: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.dsv
+[15.331s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/ament_index/resource_index/packages/fault_detection
+[15.331s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig.cmake
+[15.331s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/cmake/fault_detectionConfig-version.cmake
+[15.333s] -- Up-to-date: /home/silvia/es2_ws/install/fault_detection/share/fault_detection/package.xml
+[15.334s] Invoked command in '/home/silvia/es2_ws/build/fault_detection' returned '0': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --install /home/silvia/es2_ws/build/fault_detection

@@ -1,0 +1,22 @@
+[0.011s] Invoking command in '/home/silvia/es2_ws/build/fault_detection': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target challenge2[0m
+[0.062s] [ 50%] [32mBuilding CXX object CMakeFiles/challenge2.dir/src/main.cpp.o[0m
+[2.334s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:39:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[2.334s]    39 | }
+[2.334s]       |  [01;31m[K^[m[K
+[2.334s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:10:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.334s]    10 | [01;36m[K{[m[K
+[2.334s]       | [01;36m[K^[m[K
+[2.342s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:[m[K In constructor ‘[01m[KMinimalSubscriber::MinimalSubscriber()[m[K’:
+[2.342s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:15:7:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+[2.342s]    15 |       [01;31m[Ksubscription_[m[K = this->create_subscription<sysmonitor_interfaces::msg::Sysmon>(
+[2.342s]       |       [01;31m[K^~~~~~~~~~~~~[m[K
+[2.343s]       |       [32m[Krmw_subscription_t[m[K
+[2.395s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:[m[K At global scope:
+[2.395s] [01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:39:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[2.395s]    39 | }
+[2.395s]       |  [01;31m[K^[m[K
+[4.737s] gmake[2]: *** [CMakeFiles/challenge2.dir/build.make:76: CMakeFiles/challenge2.dir/src/main.cpp.o] Error 1
+[4.737s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/challenge2.dir/all] Error 2
+[4.738s] gmake: *** [Makefile:146: all] Error 2
+[4.739s] Invoked command in '/home/silvia/es2_ws/build/fault_detection' returned '2': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2

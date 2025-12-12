@@ -1,0 +1,6 @@
+Invoking command in '/home/silvia/es2_ws/build/sysmonitor_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/silvia/es2_ws/src/sysmonitor_interfaces -DCMAKE_INSTALL_PREFIX=/home/silvia/es2_ws/install/sysmonitor_interfaces
+Invoked command in '/home/silvia/es2_ws/build/sysmonitor_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/silvia/es2_ws/src/sysmonitor_interfaces -DCMAKE_INSTALL_PREFIX=/home/silvia/es2_ws/install/sysmonitor_interfaces
+Invoking command in '/home/silvia/es2_ws/build/sysmonitor_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/sysmonitor_interfaces -- -j2 -l2
+Invoked command in '/home/silvia/es2_ws/build/sysmonitor_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/sysmonitor_interfaces -- -j2 -l2
+Invoking command in '/home/silvia/es2_ws/build/sysmonitor_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/silvia/es2_ws/build/sysmonitor_interfaces
+Invoked command in '/home/silvia/es2_ws/build/sysmonitor_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/silvia/es2_ws/build/sysmonitor_interfaces

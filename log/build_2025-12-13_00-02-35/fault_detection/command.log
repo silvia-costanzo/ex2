@@ -1,0 +1,2 @@
+Invoking command in '/home/silvia/es2_ws/build/fault_detection': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2
+Invoked command in '/home/silvia/es2_ws/build/fault_detection' returned '2': CMAKE_PREFIX_PATH=/home/silvia/es2_ws/install/sysmonitor_interfaces:/home/silvia/es2_ws/install/fault_detection:/opt/ros/humble /usr/bin/cmake --build /home/silvia/es2_ws/build/fault_detection -- -j2 -l2

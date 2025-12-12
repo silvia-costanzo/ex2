@@ -1,0 +1,18 @@
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:39:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+   39 | }
+      |  [01;31m[K^[m[K
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:10:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   10 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:[m[K In constructor ‘[01m[KMinimalSubscriber::MinimalSubscriber()[m[K’:
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:15:7:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+   15 |       [01;31m[Ksubscription_[m[K = this->create_subscription<sysmonitor_interfaces::msg::Sysmon>(
+      |       [01;31m[K^~~~~~~~~~~~~[m[K
+      |       [32m[Krmw_subscription_t[m[K
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:[m[K At global scope:
+[01m[K/home/silvia/es2_ws/src/fault_detection/src/main.cpp:39:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+   39 | }
+      |  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/challenge2.dir/build.make:76: CMakeFiles/challenge2.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/challenge2.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
